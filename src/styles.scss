@@ -1,1 +1,9 @@
 /* You can add global styles to this file, and also import other style files */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Tus estilos SCSS personalizados aquí */
+body {
+  @apply bg-gray-100 text-gray-800;
+}

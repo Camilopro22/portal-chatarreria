@@ -1,0 +1,24 @@
+<div class="layout">
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2>Portal Chatarrería</h2>
+    <nav>
+      <a routerLink="/dashboard" routerLinkActive="active">Dashboard</a>
+      <a routerLink="/inventario" routerLinkActive="active">Inventario</a>
+      <a routerLink="/ventas" routerLinkActive="active">Ventas</a>
+      <a routerLink="/compras" routerLinkActive="active">Compras</a>
+      <a routerLink="/gastos" routerLinkActive="active">Gastos</a>
+      <a routerLink="/reportes" routerLinkActive="active">Reportes</a>
+    </nav>
+  </aside>
+
+  <!-- Contenido -->
+  <main class="content">
+    <header class="navbar">
+      <span>Bienvenido, Admin</span>
+    </header>
+    <section class="page">
+      <router-outlet></router-outlet>
+    </section>
+  </main>
+</div>
