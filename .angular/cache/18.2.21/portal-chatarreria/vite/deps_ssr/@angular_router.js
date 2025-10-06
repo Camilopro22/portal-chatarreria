@@ -1,14 +1,16 @@
 import { createRequire } from 'module';const require = createRequire(import.meta.url);
 import {
+  Title
+} from "./chunk-2IJXF3H5.js";
+import {
   DOCUMENT,
   HashLocationStrategy,
   LOCATION_INITIALIZED,
   Location,
   LocationStrategy,
   PathLocationStrategy,
-  Title,
   ViewportScroller
-} from "./chunk-EJ73ZNP5.js";
+} from "./chunk-KBOMWHVL.js";
 import {
   APP_BOOTSTRAP_LISTENER,
   APP_INITIALIZER,

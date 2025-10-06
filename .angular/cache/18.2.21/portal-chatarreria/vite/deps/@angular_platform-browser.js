@@ -27,7 +27,6 @@ import {
   createApplication,
   disableDebugTools,
   enableDebugTools,
-  getDOM,
   initDomAdapter,
   platformBrowser,
   provideClientHydration,
@@ -36,7 +35,10 @@ import {
   withHttpTransferCacheOptions,
   withI18nSupport,
   withNoHttpTransferCache
-} from "./chunk-MJZZGKEC.js";
+} from "./chunk-JITDVJVL.js";
+import {
+  getDOM
+} from "./chunk-P73P33NA.js";
 import "./chunk-WO4GTBY6.js";
 export {
   BrowserModule,
